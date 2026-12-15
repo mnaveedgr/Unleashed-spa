@@ -1,0 +1,6 @@
+{
+  "name": "Unleashed Spa",
+  "description": "Professional dog and cat grooming salon in Manhattan's East Village since 2008. 218 Avenue B, New York, NY 10009.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
