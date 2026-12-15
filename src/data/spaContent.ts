@@ -50,7 +50,7 @@ export interface ClientReview {
 
 export const SPA_INFO = {
   name: 'Unleashed Spa',
-  logo: '/images/unleashed/logo.png',
+  logo: './images/unleashed/logo.png',
   addressLine1: '218 Avenue B (13th & 14th St.)',
   addressLine2: 'New York, NY 10009',
   neighborhood: 'East Village, Manhattan',
@@ -72,7 +72,7 @@ export const SPA_INFO = {
 export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-scissor-craft',
-    image: '/images/unleashed/hero_1.jpg',
+    image: './images/unleashed/hero_1.jpg',
     alt: 'Master groomer performing delicate precision scissoring around a cream Bichon face at Unleashed Spa',
     kicker: 'East Village, NYC · Serving Pets Since 2008',
     headline: 'The most experienced and versatile groomers in the East Village.',
@@ -84,7 +84,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-asian-fusion',
-    image: '/images/unleashed/home_hero_2026.jpg',
+    image: './images/unleashed/home_hero_2026.jpg',
     alt: 'Smiling apricot teddy-bear doodle fresh from an Asian Fusion cut on Avenue B',
     kicker: '218 Avenue B · Most 5-Star Yelp Reviews in NYC',
     headline: 'Signature teddy-bear styling and gentle, stress-free care.',
@@ -96,7 +96,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-cat-grooming',
-    image: '/images/unleashed/svc_7.jpg',
+    image: './images/unleashed/svc_7.jpg',
     alt: 'Persian cat styled in a crisp Lion Clip at Unleashed Spa',
     kicker: 'Dedicated Feline Care · Manhattan, NYC',
     headline: 'Specialized cat grooming in a calm, respectful environment.',
@@ -108,7 +108,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
   {
     id: 'slide-puppy-care',
-    image: '/images/unleashed/about_1.jpeg',
+    image: './images/unleashed/about_1.jpeg',
     alt: 'Red Cavapoo puppy wearing a pink bow after a gentle first grooming session at Unleashed Spa',
     kicker: 'Open 7 Days · 9:00 AM – 5:00 PM',
     headline: 'Pampering your pets from head to paws, seven days a week.',
@@ -138,7 +138,7 @@ export const SERVICES: GroomingService[] = [
       'Blueberry facial & full blowout',
     ],
     note: 'Ask about oral treatments (teeth brushing & dental spray). Final rate depends on size, coat & temperament.',
-    image: '/images/unleashed/svc_4.jpeg',
+    image: './images/unleashed/svc_4.jpeg',
     imageAlt: 'Apricot Doodle with freshly washed and blown-out fluffy coat',
   },
   {
@@ -158,7 +158,7 @@ export const SERVICES: GroomingService[] = [
       'Light trim around eyes, face, paws & hygiene zones',
     ],
     note: 'Be sure to ask about our oral treatments (teeth brushing and dental spray).',
-    image: '/images/unleashed/svc_3.jpeg',
+    image: './images/unleashed/svc_3.jpeg',
     imageAlt: 'Shih Tzu wearing a teal harness after a clean face and foot Mini Groom',
   },
   {
@@ -178,7 +178,7 @@ export const SERVICES: GroomingService[] = [
       'Blueberry facial, ear cleaning & nail clipping',
     ],
     note: 'Oral care add-ons (teeth brushing & dental spray) available upon request.',
-    image: '/images/unleashed/svc_1.jpeg',
+    image: './images/unleashed/svc_1.jpeg',
     imageAlt: 'Standard Poodle with sculpted crown and clean-shaven muzzle from Full Grooming Package',
     featured: true,
   },
@@ -198,7 +198,7 @@ export const SERVICES: GroomingService[] = [
       'Blueberry facial, nail trim, paw pads & ear care',
     ],
     note: 'Recommended for Poodles, Bichons, Maltese, Shih Tzus, Pomeranians & Doodles.',
-    image: '/images/unleashed/about_2.jpeg',
+    image: './images/unleashed/about_2.jpeg',
     imageAlt: 'Pomeranian styled in a plush rounded Asian Fusion teddy-bear cut',
     featured: true,
   },
@@ -217,7 +217,7 @@ export const SERVICES: GroomingService[] = [
       'Cat Scissor Cut Package — $210 (custom full-coat scissor styling & spa care)',
     ],
     note: 'Oral treatment (teeth brushing & dental spray) available as an add-on.',
-    image: '/images/unleashed/svc_7.jpg',
+    image: './images/unleashed/svc_7.jpg',
     imageAlt: 'Long-haired ginger and white Persian cat wearing a neat Lion Clip',
     featured: true,
   },
@@ -235,7 +235,7 @@ export const SERVICES: GroomingService[] = [
       'Preserves authentic harsh wire texture & pigment',
       'Breed-appropriate shaping, nails & ear care',
     ],
-    image: '/images/unleashed/svc_2.jpeg',
+    image: './images/unleashed/svc_2.jpeg',
     imageAlt: 'Wire-haired Brussels Griffon receiving careful hand stripping on the grooming table',
   },
   {
@@ -252,7 +252,7 @@ export const SERVICES: GroomingService[] = [
       'Force-air blowout to release packed undercoat',
       'Specialized deshedding tools & thorough brushing finish',
     ],
-    image: '/images/unleashed/svc_5.jpg',
+    image: './images/unleashed/svc_5.jpg',
     imageAlt: 'Double-coated Siberian Husky following a thorough Deshedding Treatment',
   },
   {
@@ -269,7 +269,7 @@ export const SERVICES: GroomingService[] = [
       'Strict 1-hour maximum time cap for pet safety & comfort',
       'Transparent guidance when a fresh reset trim is kinder',
     ],
-    image: '/images/unleashed/about_3.jpeg',
+    image: './images/unleashed/about_3.jpeg',
     imageAlt: 'Happy apricot Toy Poodle wearing a bandana after gentle coat care',
   },
 ];
@@ -305,7 +305,7 @@ export const SPECIAL_FEES = [
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
     id: 'gal-1',
-    image: '/images/unleashed/hero_1.jpg',
+    image: './images/unleashed/hero_1.jpg',
     alt: 'Bichon Frise getting precision eye-area scissor detailing',
     title: 'Precision Scissor Work',
     category: 'dogs',
@@ -314,7 +314,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-2',
-    image: '/images/unleashed/home_hero_2026.jpg',
+    image: './images/unleashed/home_hero_2026.jpg',
     alt: 'Golden Teddy-Bear Poodle smiling outside Unleashed Spa on Avenue B',
     title: 'Avenue B Smile',
     category: 'teddy-cuts',
@@ -323,7 +323,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-3',
-    image: '/images/unleashed/svc_7.jpg',
+    image: './images/unleashed/svc_7.jpg',
     alt: 'Persian cat with freshly sculpted Lion Clip',
     title: 'Feline Lion’s Clip',
     category: 'cats',
@@ -332,7 +332,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-4',
-    image: '/images/unleashed/about_1.jpeg',
+    image: './images/unleashed/about_1.jpeg',
     alt: 'Red Cavapoo puppy wearing pink bow after first spa groom',
     title: 'Puppy’s First Makeover',
     category: 'teddy-cuts',
@@ -341,7 +341,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-5',
-    image: '/images/unleashed/about_2.jpeg',
+    image: './images/unleashed/about_2.jpeg',
     alt: 'Pomeranian before and after plush round teddy-bear trim',
     title: 'Plush Pomeranian Sculpt',
     category: 'teddy-cuts',
@@ -350,7 +350,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-6',
-    image: '/images/unleashed/svc_1.jpeg',
+    image: './images/unleashed/svc_1.jpeg',
     alt: 'Standard Poodle with classic clean face and topknot',
     title: 'Classic Breed Profile',
     category: 'dogs',
@@ -359,7 +359,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-7',
-    image: '/images/unleashed/svc_2.jpeg',
+    image: './images/unleashed/svc_2.jpeg',
     alt: 'Brussels Griffon wire coat hand stripping session',
     title: 'Artisan Hand Stripping',
     category: 'dogs',
@@ -368,7 +368,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-8',
-    image: '/images/unleashed/svc_3.jpeg',
+    image: './images/unleashed/svc_3.jpeg',
     alt: 'Shih Tzu looking fresh after a Mini Groom',
     title: 'Clean Eyes & Face',
     category: 'teddy-cuts',
@@ -377,7 +377,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-9',
-    image: '/images/unleashed/svc_4.jpeg',
+    image: './images/unleashed/svc_4.jpeg',
     alt: 'Golden Doodle with bouncy blown-out coat',
     title: 'Blueberry Facial & Blowout',
     category: 'dogs',
@@ -386,7 +386,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-10',
-    image: '/images/unleashed/svc_5.jpg',
+    image: './images/unleashed/svc_5.jpg',
     alt: 'Siberian Husky with sleek deshedded double coat',
     title: 'Undercoat Release',
     category: 'dogs',
@@ -395,7 +395,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
   {
     id: 'gal-11',
-    image: '/images/unleashed/about_3.jpeg',
+    image: './images/unleashed/about_3.jpeg',
     alt: 'Apricot Poodle wearing festive bandana at Unleashed Spa',
     title: 'Ready for the East Village',
     category: 'teddy-cuts',

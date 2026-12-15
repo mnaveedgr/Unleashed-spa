@@ -21,7 +21,7 @@ export function AboutSection({ onBookClick }: AboutSectionProps) {
               className="col-span-2 relative rounded-2xl overflow-hidden bg-[#E9EEEC] border border-[#181D1C]/10 min-h-[300px]"
             >
               <SafeImage
-                src="/images/unleashed/home_hero_2026.jpg"
+                src="./images/unleashed/home_hero_2026.jpg"
                 alt="Happy apricot poodle outside Unleashed Spa on Avenue B"
                 fallbackTitle="East Village Family Salon"
                 className="w-full h-full object-cover"
@@ -36,7 +36,7 @@ export function AboutSection({ onBookClick }: AboutSectionProps) {
               className="relative rounded-2xl overflow-hidden bg-[#F1F4F3] border border-[#181D1C]/10 aspect-[4/5]"
             >
               <SafeImage
-                src="/images/unleashed/home_img5.png"
+                src="./images/unleashed/home_img5.png"
                 alt="Freshly groomed Yorkshire Terrier portrait"
                 fallbackTitle="Yorkie Styling"
                 className="w-full h-full object-contain pt-4 px-2"
@@ -51,7 +51,7 @@ export function AboutSection({ onBookClick }: AboutSectionProps) {
               className="relative rounded-2xl overflow-hidden bg-[#E9EEEC] border border-[#181D1C]/10 aspect-[4/5]"
             >
               <SafeImage
-                src="/images/unleashed/about_3.jpeg"
+                src="./images/unleashed/about_3.jpeg"
                 alt="Groomed toy poodle wearing a playful bandana at Unleashed Spa"
                 fallbackTitle="Happy Client"
                 className="w-full h-full object-cover"
